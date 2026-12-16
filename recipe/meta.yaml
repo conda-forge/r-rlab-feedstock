@@ -3,7 +3,7 @@
 
 package:
   name: r-rlab
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8dbe8aec41f3b99904307c07c449850b34b9542d017353ac555a0836576ef2af
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
